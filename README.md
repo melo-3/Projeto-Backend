@@ -1,2 +1,2 @@
 # Projeto-Backend
-Grupo Aurora
+Grupo Aurora - projeto gestão de cursos e alunos
